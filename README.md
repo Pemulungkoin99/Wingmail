@@ -1,6 +1,8 @@
 # Wingmail — Island Post Run
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Pemulungkoin99/Wingmail/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Pemulungkoin99/Wingmail/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A complete, original flight game that runs offline in a desktop browser
