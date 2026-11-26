@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wingmail — Island Post Run</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b1622; overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #veil {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 38%, rgba(10, 26, 43, 0.25), rgba(5, 12, 22, 0.78));
+    color: #f4ead2; font-family: Georgia, 'Times New Roman', serif; text-align: center;
+    cursor: pointer; user-select: none; z-index: 5;
+  }
+  #veil .card { max-width: 620px; padding: 28px 34px; }
+  #veil h1 {
+    margin: 0 0 4px; font-size: 58px; letter-spacing: 10px; font-weight: 700; color: #ffd98a;
+    text-shadow: 0 3px 0 #7a4b12, 0 10px 28px rgba(0,0,0,0.55);
+  }
+  #veil h2 { margin: 0 0 14px; font-size: 17px; letter-spacing: 5px; font-weight: 400; color: #bcd7ea; }
+  #veil p { font-size: 15.5px; line-height: 1.55; color: #e8e2cf; margin: 8px 0; }
+  #veil table { margin: 14px auto 6px; border-collapse: collapse; font-size: 14.5px; color: #dfe9f2; }
+  #veil td { padding: 2.5px 10px; text-align: left; }
+  #veil td.k { text-align: right; color: #ffd98a; font-family: 'Courier New', monospace; font-weight: 700; }
+  #veil .go { margin-top: 16px; font-size: 16px; letter-spacing: 3px; color: #9fe8a9; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+  #veil.hidden { display: none; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="screen" width="1280" height="720"></canvas></div>
+
+<div id="veil">
+  <div class="card">
+    <h1>WINGMAIL</h1>
+    <h2>ISLAND POST RUN</h2>
+    <p>The morning mail will not fly itself. Take the little red post plane off the
+       island strip, thread every golden gate over the bay, and bring her back
+       down on the runway in one piece. The islanders are watching.</p>
+    <table>
+      <tr><td class="k">W / S</td><td>throttle up / down</td><td class="k">&#8592; &#8594;</td><td>bank left / right</td></tr>
+      <tr><td class="k">&#8593; / &#8595;</td><td>stick: push / pull (nose down / up)</td><td class="k">SPACE</td><td>wheel brakes</td></tr>
+      <tr><td class="k">C</td><td>camera: chase / cockpit</td><td class="k">M</td><td>sound on / off</td></tr>
+      <tr><td class="k">P</td><td>pause</td><td class="k">R</td><td>fly it again</td></tr>
+    </table>
+    <p class="go">CLICK OR PRESS ENTER TO FLY</p>
+  </div>
+</div>
+
+<script src="js/engine3d.js"></script>
+<script src="js/world.js"></script>
+<script src="js/plane.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
